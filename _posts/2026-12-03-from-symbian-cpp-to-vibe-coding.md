@@ -64,15 +64,15 @@ permalink: /blog/from-symbian-cpp-to-vibe-coding/
 
 <figure class="editorial-figure"><img src="/assets/symbian-to-vibe-coding/timeline.webp" alt="Timeline from Symbian native C++ through app stores, cross-platform frameworks and AI agents" width="1920" height="1080"><figcaption>Selected milestones, not mutually exclusive eras. Original timeline: Sanat Utility Studio.</figcaption></figure>
 
-<h2>A personal perspective</h2>
+<h2>From experimentation to independent development</h2>
 
-<p>My own experience was modest compared with that of professional Symbian developers. I experimented with modifying existing phone software using editing tools; I did not write native Symbian applications from scratch. I also hand-coded HTML websites, controlling the text, colours, fonts and links myself. Pursuing medicine left little time to learn more demanding programming languages.</p>
+<p>The evolution of development tools has fundamentally changed what independent developers and small studios can accomplish. Tasks that once required extensive platform-specific expertise, specialised teams and considerable development time are increasingly accessible through modern frameworks, open-source ecosystems and AI-assisted workflows.</p>
 
-<p>AI has changed what I can realistically attempt as an independent developer. At Sanat Utility Studio, projects such as <a href="https://sanatutilitystudio.github.io/kcallog.html">KCalLog</a>, <a href="https://sanatutilitystudio.github.io/audioprep-studio.html">AudioPrep Studio</a> and the <a href="https://sanatutilitystudio.github.io/sanat-relay.html">Sanat Relay Desktop Agent</a> illustrate different ways that an idea can become working software through AI-assisted development.</p>
+<p>At Sanat Utility Studio, projects such as <a href="https://sanatutilitystudio.github.io/kcallog.html">KCalLog</a>, <a href="https://sanatutilitystudio.github.io/audioprep-studio.html">AudioPrep Studio</a> and the <a href="https://sanatutilitystudio.github.io/sanat-relay.html">Sanat Relay Desktop Agent</a> demonstrate how these technologies can be applied to practical software development.</p>
 
-<p>The work is not simply a sequence of prompts. It involves deciding what the software should do, examining unexpected behaviour, testing builds, making trade-offs and sometimes undoing a change that seemed perfectly sensible five minutes earlier.</p>
+<p>The development process extends well beyond generating code. It involves architectural decisions, iterative refinement, debugging, performance optimisation, security considerations and release validation.</p>
 
-<p>Being a doctor has not magically made me a software engineer. But defining a problem carefully, evaluating evidence and being willing to revise an initial hypothesis are useful habits in both disciplines.</p>
+<p>AI accelerates implementation, but the direction, quality and reliability of the final product still depend on the decisions made throughout its development. The tools have evolved; the principles of good engineering remain relevant.</p>
 
 <h2>The hard part has moved</h2>
 
